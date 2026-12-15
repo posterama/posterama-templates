@@ -1,10 +1,11 @@
-# Square Glow Poster Template
-# Featured square at top with glowing border and dark textured frame
+# Titan
+# A soft gold gradient from the top and a black ribbon with gold edges at the
+# bottom holding the logo.
 # Note: Template ID is determined by the directory name
 
 name: "Titan"
-description: "Elegant poster with subtle yellow gradient overlay and black ribbon with gold borders containing centered logo at the bottom"
-version: "1.1"
+description: "Soft gold gradient and a black ribbon with gold edges holding the logo"
+version: "1.2"
 author: "PosterApp"
 
 steps:

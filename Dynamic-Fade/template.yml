@@ -1,10 +1,10 @@
-# Dynamic Fade Poster Template
+# Dynamic Fade
 # Fade color adapts dynamically based on poster's dominant color
 # Note: Template ID is determined by the directory name
 
 name: "Dynamic Fade"
-description: "Filter with dynamic fade based on poster's dominant color"
-version: "2.1"
+description: "Fade in the poster's own dominant colour, with the logo at the bottom"
+version: "2.2"
 author: "PosterApp"
 
 steps:

@@ -1,11 +1,10 @@
-# Classic Poster Template
-# Enhanced contrast with custom gradient overlay
-# Uses musikman gradient for a different gradient effect
+# Nexus
+# The art blurred and darkened, with the logo in the middle.
 # Note: Template ID is determined by the directory name
 
 name: "Nexus"
-description: "Logo in the middle with a blurred background style"
-version: "1.2"
+description: "Blurred, darkened art with the logo in the middle"
+version: "1.3"
 author: "PosterApp"
 
 steps:

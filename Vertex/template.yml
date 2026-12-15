@@ -1,10 +1,10 @@
-# Top Frame Poster Template
-# Elegant corner borders with gradient overlays
+# Vertex
+# Corner borders with top and bottom gradients and the logo at the top.
 # Note: Template ID is determined by the directory name
 
 name: "Vertex"
-description: "Elegant corner borders with top and bottom gradient overlays, featuring logo placement at the top"
-version: "1.1"
+description: "Corner borders, top and bottom gradients, and the logo at the top"
+version: "1.2"
 author: "PosterApp"
 
 steps:

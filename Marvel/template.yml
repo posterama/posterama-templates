@@ -1,11 +1,10 @@
-# Classic Poster Template
-# Enhanced contrast with custom gradient overlay
-# Uses musikman gradient for a different gradient effect
+# Marvel
+# White border and a solid black band at the bottom with the logo.
 # Note: Template ID is determined by the directory name
 
 name: "Marvel"
-description: "Solid black bottom overlay and a White border, logo positioned in the south"
-version: "1.1"
+description: "White border and a solid black band at the bottom holding the logo"
+version: "1.2"
 author: "PosterApp"
 
 steps:

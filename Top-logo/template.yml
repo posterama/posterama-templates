@@ -1,11 +1,11 @@
-# Top Logo Poster Template
+# Top Logo
 # Black fade falling from the top edge, logo at the top with a soft
 # shadow so it reads on any art
 # Note: Template ID is determined by the directory name
 
-name: "Top logo"
-description: "Black fade from the top with the logo placed at the top"
-version: "1.1"
+name: "Top Logo"
+description: "Black fade from the top with the logo at the top"
+version: "1.2"
 author: "PosterApp"
 
 steps:

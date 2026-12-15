@@ -1,11 +1,11 @@
-# Bottom Logo Poster Template
+# Bottom Logo
 # Black fade rising from the bottom edge, logo at the bottom with a soft
 # shadow so it reads on any art
 # Note: Template ID is determined by the directory name
 
-name: "Bottom-logo"
-description: "Black fade from the bottom with the logo placed at the bottom"
-version: "1.2"
+name: "Bottom Logo"
+description: "Black fade from the bottom with the logo at the bottom"
+version: "1.3"
 author: "PosterApp"
 
 steps:

@@ -1,10 +1,10 @@
-# Radiant Frame Poster Template
+# Radiant
 # Thin yellow border with radial vignette effect
 # Note: Template ID is determined by the directory name
 
 name: "Radiant"
-description: "Thin yellow border with dark radial vignette and small south-centered logo"
-version: "1.1"
+description: "Thin yellow border, a dark radial vignette and a small logo at the bottom"
+version: "1.2"
 author: "PosterApp"
 
 steps:

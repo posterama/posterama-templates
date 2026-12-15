@@ -1,11 +1,11 @@
-# Status-Based Border Template
-# Dynamic border colors and labels based on show status using custom variables
-# Demonstrates the template variables system with map-type variable lookups
+# Status Radiant
+# Border colour and badge follow the show's status (returning, ended…), using
+# map-type template variables.
 # Note: Template ID is determined by the directory name
 
-name: "Status-Radiant"
-description: "Dynamic status-colored border and badge with radial vignette effect"
-version: "1.4"
+name: "Status Radiant"
+description: "Border and badge coloured by the show's status, with a radial vignette"
+version: "1.5"
 author: "PosterApp"
 
 variables:
