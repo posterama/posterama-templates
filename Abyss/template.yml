@@ -6,7 +6,7 @@
 
 name: "Abyss"
 description: "Deep fade to solid black with the logo, a thin rule and the year and genre"
-version: "1.0"
+version: "1.1"
 author: "SuFx"
 
 variables:
@@ -126,7 +126,7 @@ steps:
       - "-fill"
       - "white"
       - "-font"
-      - "{{templateResources}}/fonts/CoreSansA65Bold.otf"
+      - "{{templateResources}}/fonts/NunitoSans-Bold.ttf"
       - "-pointsize"
       - "{{titleSize}}"
       - "-interline-spacing"
@@ -168,7 +168,7 @@ steps:
       - "-fill"
       - "rgba(255,255,255,0.7)"
       - "-font"
-      - "{{templateResources}}/fonts/CoreSansA45Regular.otf"
+      - "{{templateResources}}/fonts/NunitoSans-Regular.ttf"
       - "+size"
       - "-pointsize"
       - "30"

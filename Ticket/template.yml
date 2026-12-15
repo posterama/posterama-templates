@@ -6,7 +6,7 @@
 
 name: "Ticket"
 description: "Ticket stub at the bottom with year, runtime or seasons and the TMDB score"
-version: "1.0"
+version: "1.1"
 author: "SuFx"
 
 variables:
@@ -121,7 +121,7 @@ steps:
       - "-fill"
       - "white"
       - "-font"
-      - "{{templateResources}}/fonts/CoreSansA65Bold.otf"
+      - "{{templateResources}}/fonts/NunitoSans-Bold.ttf"
       - "-pointsize"
       - "{{titleSize}}"
       - "-size"
@@ -154,7 +154,7 @@ steps:
       - "-gravity"
       - "north"
       - "-font"
-      - "{{templateResources}}/fonts/CoreSansA45Regular.otf"
+      - "{{templateResources}}/fonts/NunitoSans-Regular.ttf"
       - "-pointsize"
       - "24"
       - "-kerning"
@@ -172,7 +172,7 @@ steps:
       - "{{label3}}"
       # Values
       - "-font"
-      - "{{templateResources}}/fonts/CoreSansA65Bold.otf"
+      - "{{templateResources}}/fonts/NunitoSans-Bold.ttf"
       - "-pointsize"
       - "58"
       - "-kerning"
@@ -197,7 +197,7 @@ steps:
       - "-gravity"
       - "north"
       - "-font"
-      - "{{templateResources}}/fonts/CoreSansA45Regular.otf"
+      - "{{templateResources}}/fonts/NunitoSans-Regular.ttf"
       - "-pointsize"
       - "34"
       - "-kerning"

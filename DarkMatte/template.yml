@@ -5,7 +5,7 @@
 
 name: "DarkMatte Style"
 description: "DarkMatte style with gradient overlay and logo placement"
-version: "1.1"
+version: "1.2"
 
 steps:
   - name: "darken-base"
@@ -38,7 +38,7 @@ steps:
     condition: "isSeason"
     args:
       - "-font"
-      - "{{templateResources}}/fonts/core-sans-a/CoreSansA65Bold.otf"
+      - "{{templateResources}}/fonts/NunitoSans-Bold.ttf"
       - "-pointsize"
       - "40"
       - "-fill"

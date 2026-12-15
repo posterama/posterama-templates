@@ -6,7 +6,7 @@
 
 name: "Collection"
 description: "Collection name in large capitals over a dark fade, with the number of titles"
-version: "1.1"
+version: "1.2"
 author: "SuFx"
 
 variables:
@@ -61,7 +61,7 @@ steps:
       - "-fill"
       - "white"
       - "-font"
-      - "{{templateResources}}/fonts/CoreSansA65Bold.otf"
+      - "{{templateResources}}/fonts/NunitoSans-Bold.ttf"
       - "-pointsize"
       - "{{titleSize}}"
       - "-interline-spacing"
@@ -101,7 +101,7 @@ steps:
       - "-fill"
       - "rgba(255,255,255,0.8)"
       - "-font"
-      - "{{templateResources}}/fonts/CoreSansA45Regular.otf"
+      - "{{templateResources}}/fonts/NunitoSans-Regular.ttf"
       - "+size"
       - "-pointsize"
       - "34"

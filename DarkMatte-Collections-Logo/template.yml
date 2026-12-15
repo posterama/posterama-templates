@@ -9,7 +9,7 @@
 
 name: "Dark matte collections logo"
 description: "DarkMatte look for collections: logo over a dark fade, with the number of titles"
-version: "1.0"
+version: "1.1"
 author: "SuFx"
 
 variables:
@@ -91,7 +91,7 @@ steps:
       - "-fill"
       - "white"
       - "-font"
-      - "{{templateResources}}/fonts/CoreSansA65Bold.otf"
+      - "{{templateResources}}/fonts/NunitoSans-Bold.ttf"
       - "-pointsize"
       - "{{nameSize}}"
       - "-kerning"
@@ -135,7 +135,7 @@ steps:
       - "-fill"
       - "rgba(255,255,255,0.75)"
       - "-font"
-      - "{{templateResources}}/fonts/CoreSansA45Regular.otf"
+      - "{{templateResources}}/fonts/NunitoSans-Regular.ttf"
       - "+size"
       - "-pointsize"
       - "32"

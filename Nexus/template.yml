@@ -5,7 +5,7 @@
 
 name: "Nexus"
 description: "Logo in the middle with a blurred background style"
-version: "1.1"
+version: "1.2"
 author: "PosterApp"
 
 steps:
@@ -34,7 +34,7 @@ steps:
     condition: "isSeason"
     args:
       - "-font"
-      - "Arial-Bold"
+      - "{{templateResources}}/fonts/Arimo-Bold.ttf"
       - "-pointsize"
       - "45"
       - "-fill"

@@ -4,7 +4,7 @@
 
 name: "Greyscale-Text"
 description: "Black and white filter with faded border and small south-centered signature text"
-version: "1.1"
+version: "1.2"
 author: "PosterApp"
 
 steps:
@@ -48,7 +48,7 @@ steps:
       - "-fill"
       - "white"
       - "-font"
-      - "{{templateResources}}/fonts/Colus-Regular.ttf"
+      - "{{templateResources}}/fonts/Cinzel-Bold.ttf"
       - "-pointsize"
       - "96"
       - "-size"
