@@ -1,0 +1,116 @@
+# Collection poster
+# Darkens the lower part of the art and sets the collection name in large
+# capitals, with a thin rule and a "COLLECTION · N TITLES" label under it.
+# A logo, when one is picked, replaces the name.
+# Note: Template ID is determined by the directory name
+
+name: "Collection"
+description: "Collection name in large capitals over a dark fade, with the number of titles"
+version: "1.1"
+author: "SuFx"
+
+variables:
+  titleSize:
+    type: expr
+    value: "title == null ? 100 : title.length <= 8 ? 130 : title.length <= 14 ? 108 : title.length <= 22 ? 90 : 76"
+
+  countLabel:
+    type: expr
+    value: "collectionMemberCount > 0 ? 'COLLECTION  ·  ' + collectionMemberCount + (collectionMemberCount == 1 ? ' TITLE' : ' TITLES') : 'COLLECTION'"
+
+steps:
+  - name: "darken-bottom"
+    args:
+      - "("
+      - "-size"
+      - "1000x1050"
+      - "gradient:none-rgba(0,0,0,0.55)"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-composite"
+      - "("
+      - "-size"
+      - "1000x520"
+      - "gradient:none-rgba(0,0,0,0.85)"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-composite"
+
+  - name: "add-logo"
+    condition: "hasLogo"
+    args:
+      - "("
+      - "{{logoPath}}"
+      - "-resize"
+      - "700x260>"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-geometry"
+      - "+0+190"
+      - "-composite"
+
+  - name: "collection-name"
+    condition: "!hasLogo && title != null"
+    args:
+      - "("
+      - "-background"
+      - "none"
+      - "-fill"
+      - "white"
+      - "-font"
+      - "{{templateResources}}/fonts/CoreSansA65Bold.otf"
+      - "-pointsize"
+      - "{{titleSize}}"
+      - "-interline-spacing"
+      - "-10"
+      - "-size"
+      - "880x"
+      - "-gravity"
+      - "center"
+      - "caption:{{title|upper}}"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-geometry"
+      - "+0+190"
+      - "-composite"
+
+  - name: "rule"
+    condition: "isCollection"
+    args:
+      - "("
+      - "-size"
+      - "120x4"
+      - "xc:rgba(255,255,255,0.85)"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-geometry"
+      - "+0+150"
+      - "-composite"
+
+  - name: "label"
+    condition: "isCollection"
+    args:
+      - "("
+      - "-background"
+      - "none"
+      - "-fill"
+      - "rgba(255,255,255,0.8)"
+      - "-font"
+      - "{{templateResources}}/fonts/CoreSansA45Regular.otf"
+      - "+size"
+      - "-pointsize"
+      - "34"
+      - "-kerning"
+      - "9"
+      - "label:{{countLabel}}"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-geometry"
+      - "+0+80"
+      - "-composite"

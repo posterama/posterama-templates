@@ -1,0 +1,39 @@
+# Signature Frame Poster Template
+# Black and white with faded border effect
+# Note: Template ID is determined by the directory name
+
+name: "Greyscale"
+description: "Black and white filter with faded border and small south-centered signature text"
+version: "1.2"
+author: "PosterApp"
+
+steps:
+  - name: "convert-to-greyscale"
+    args:
+      - "-colorspace"
+      - "Gray"
+
+  - name: "add-bottom-gradient"
+    args:
+      - "("
+      - "-size"
+      - "{{posterWidth}}x{{posterHeight}}"
+      - "gradient:transparent-#222222"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-composite"
+
+  - name: "add-logo"
+    condition: "hasLogo"
+    args:
+      - "("
+      - "{{logoPath}}"
+      - "-resize"
+      - "600x200"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-geometry"
+      - "+0+100"
+      - "-composite"

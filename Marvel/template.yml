@@ -1,0 +1,57 @@
+# Classic Poster Template
+# Enhanced contrast with custom gradient overlay
+# Uses musikman gradient for a different gradient effect
+# Note: Template ID is determined by the directory name
+
+name: "Marvel"
+description: "Solid black bottom overlay and a White border, logo positioned in the south"
+version: "1.1"
+author: "PosterApp"
+
+steps:
+  - name: "add-border"
+    args:
+      - "-stroke"
+      - "white"
+      - "-strokewidth"
+      - "90"
+      - "-fill"
+      - "none"
+      - "-draw"
+      - "rectangle 0,0 999,1499"
+
+  - name: "add-solid-black-bottom-with-logo"
+    condition: "hasLogo"
+    args:
+      - "("
+      - "-size"
+      - "1000x210"
+      - "xc:black"
+      - "("
+      - "{{logoPath}}"
+      - "-resize"
+      - "600x160"
+      - ")"
+      - "-gravity"
+      - "center"
+      - "-compose"
+      - "over"
+      - "-composite"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-compose"
+      - "over"
+      - "-composite"
+
+  - name: "add-solid-black-bottom-without-logo"
+    condition: "not hasLogo"
+    args:
+      - "("
+      - "-size"
+      - "1000x210"
+      - "xc:black"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-composite"

@@ -1,0 +1,69 @@
+# Top Logo Poster Template
+# Black fade falling from the top edge, logo at the top with a soft
+# shadow so it reads on any art
+# Note: Template ID is determined by the directory name
+
+name: "Top logo"
+description: "Black fade from the top with the logo placed at the top"
+version: "1.1"
+author: "PosterApp"
+
+steps:
+  - name: "add-top-fade"
+    condition: "hasLogo"
+    args:
+      # Two stacked gradients: a long gentle one and a short deep one,
+      # so the fade has no visible edge
+      - "("
+      - "-size"
+      - "1000x700"
+      - "gradient:rgba(0,0,0,0.5)-none"
+      - ")"
+      - "-gravity"
+      - "north"
+      - "-compose"
+      - "over"
+      - "-composite"
+      - "("
+      - "-size"
+      - "1000x400"
+      - "gradient:rgba(0,0,0,0.75)-none"
+      - ")"
+      - "-gravity"
+      - "north"
+      - "-compose"
+      - "over"
+      - "-composite"
+
+  - name: "add-logo"
+    condition: "hasLogo"
+    args:
+      # Logo with a soft black glow cut from its own shape, so it stays
+      # readable on busy art
+      - "("
+      - "{{logoPath}}"
+      - "-resize"
+      - "600x200>"
+      - "-background"
+      - "none"
+      - "("
+      - "+clone"
+      - "-background"
+      - "black"
+      - "-shadow"
+      - "70x14+0+0"
+      - ")"
+      - "+swap"
+      - "-background"
+      - "none"
+      - "-layers"
+      - "merge"
+      - "+repage"
+      - ")"
+      - "-gravity"
+      - "north"
+      - "-geometry"
+      - "+0+72"
+      - "-compose"
+      - "over"
+      - "-composite"

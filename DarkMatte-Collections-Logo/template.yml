@@ -1,0 +1,150 @@
+# Dark matte collections logo
+# Dark matte collections with the logo in place of the name: DarkMatte's matte
+# grade and gradient, the logo over the dark fade, a thin rule, and
+# "COLLECTION · N TITLES". Turn "Add logo" on when applying. TMDB has no
+# collection logos, so Posterama uses the logo of the member that carries the
+# collection's name (Alien, Toy Story…). With no logo the name is set in
+# large capitals instead, so a poster never comes out blank.
+# Note: Template ID is determined by the directory name
+
+name: "Dark matte collections logo"
+description: "DarkMatte look for collections: logo over a dark fade, with the number of titles"
+version: "1.0"
+author: "SuFx"
+
+variables:
+  # Long names get smaller type and less spacing so they stay on two lines
+  nameSize:
+    type: expr
+    value: "title == null ? 96 : title.length <= 8 ? 118 : title.length <= 14 ? 98 : title.length <= 22 ? 82 : 68"
+  nameKerning:
+    type: expr
+    value: "title == null ? 14 : title.length <= 8 ? 22 : title.length <= 14 ? 14 : 6"
+  countLabel:
+    type: expr
+    value: "collectionMemberCount > 0 ? 'COLLECTION  ·  ' + collectionMemberCount + (collectionMemberCount == 1 ? ' TITLE' : ' TITLES') : 'COLLECTION'"
+
+steps:
+  - name: "darken-base"
+    args:
+      - "-level"
+      - "-54%,80%"
+      - "-colorspace"
+      - "RGB"
+
+  - name: "gradient-overlay"
+    args:
+      - "{{templateResources}}/overlays/defaultGradient.png"
+      - "-composite"
+
+  - name: "deepen-bottom"
+    args:
+      # A little more dark under the name than DarkMatte gives a logo
+      - "("
+      - "-size"
+      - "1000x620"
+      - "gradient:none-rgba(0,0,0,0.6)"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-compose"
+      - "over"
+      - "-composite"
+
+  - name: "add-logo"
+    condition: "hasLogo"
+    args:
+      - "("
+      - "{{logoPath}}"
+      - "-resize"
+      - "640x250>"
+      - "-background"
+      - "none"
+      - "("
+      - "+clone"
+      - "-background"
+      - "black"
+      - "-shadow"
+      - "60x12+0+0"
+      - ")"
+      - "+swap"
+      - "-background"
+      - "none"
+      - "-layers"
+      - "merge"
+      - "+repage"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-geometry"
+      - "+0+196"
+      - "-compose"
+      - "over"
+      - "-composite"
+
+  - name: "collection-name"
+    condition: "!hasLogo && title != null"
+    args:
+      - "("
+      - "-background"
+      - "none"
+      - "-fill"
+      - "white"
+      - "-font"
+      - "{{templateResources}}/fonts/CoreSansA65Bold.otf"
+      - "-pointsize"
+      - "{{nameSize}}"
+      - "-kerning"
+      - "{{nameKerning}}"
+      - "-interline-spacing"
+      - "-6"
+      - "-size"
+      - "900x"
+      - "-gravity"
+      - "center"
+      - "caption:{{title|upper}}"
+      - "-trim"
+      - "+repage"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-geometry"
+      - "+0+200"
+      - "-compose"
+      - "over"
+      - "-composite"
+
+  - name: "rule"
+    args:
+      - "("
+      - "-size"
+      - "90x3"
+      - "xc:rgba(255,255,255,0.7)"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-geometry"
+      - "+0+160"
+      - "-composite"
+
+  - name: "label"
+    args:
+      - "("
+      - "-background"
+      - "none"
+      - "-fill"
+      - "rgba(255,255,255,0.75)"
+      - "-font"
+      - "{{templateResources}}/fonts/CoreSansA45Regular.otf"
+      - "+size"
+      - "-pointsize"
+      - "32"
+      - "-kerning"
+      - "10"
+      - "label:{{countLabel}}"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-geometry"
+      - "+0+96"
+      - "-composite"

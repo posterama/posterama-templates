@@ -1,0 +1,85 @@
+# Classic Poster Template
+# Enhanced contrast with custom gradient overlay
+# Uses musikman gradient for a different gradient effect
+# Note: Template ID is determined by the directory name
+
+name: "Musikmann-Text"
+description: "White border with show name at the bottom, no logo"
+version: "1.1"
+author: "PosterApp"
+
+steps:
+  - name: "add-solid-black-bottom"
+    args:
+      - "("
+      - "-size"
+      - "1000x200"
+      - "xc:black"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-composite"
+
+  - name: "add-bottom-gradient"
+    args:
+      - "("
+      - "-size"
+      - "1000x300"
+      - "gradient:transparent-black"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-geometry"
+      - "+0+200"
+      - "-composite"
+
+  - name: "add-logo"
+    condition: "hasLogo"
+    args:
+      - "("
+      - "{{logoPath}}"
+      - "-resize"
+      - "600x260"
+      - ")"
+      - "-gravity"
+      - "center"
+      - "-composite"
+
+  - name: "add-border"
+    args:
+      - "-stroke"
+      - "white"
+      - "-strokewidth"
+      - "50"
+      - "-fill"
+      - "none"
+      - "-draw"
+      - "rectangle 0,0 999,1499"
+      - "-stroke"
+      - "none"
+      - "-strokewidth"
+      - "0"
+
+  - name: "show-title-text"
+    condition: "title != null"
+    args:
+      - "("
+      - "-background"
+      - "none"
+      - "-fill"
+      - "white"
+      - "-font"
+      - "{{templateResources}}/fonts/Arial-Bold.ttf"
+      - "-pointsize"
+      - "96"
+      - "-size"
+      - "900x250"
+      - "-gravity"
+      - "center"
+      - "caption:{{title|upper}}"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-geometry"
+      - "+0+100"
+      - "-composite"

@@ -1,94 +1,60 @@
-<h1 align="center">Posterama Templates</h1>
+<h1 align="center">Posterama default templates</h1>
 
 <p align="center">
-  A starter repo for making your own <a href="https://github.com/SuFxGIT/posterama">Posterama</a>
-  poster templates. Fork it, add your templates, and add your fork to Posterama.
+  The 21 ready-made poster templates for <a href="https://github.com/SuFxGIT/posterama">Posterama</a>:
+  fades, floating cards, duotones, tickets and collection posters.
 </p>
 
 <p align="center">
-  <img src="docs/example.jpg" alt="The Example template with a logo and with the title as text" width="900">
+  <img src="docs/templates-gallery.jpg" alt="All 21 templates" width="900">
 </p>
 
-## Get started
+## Use them
 
-1. **Fork this repo** (the **Fork** button at the top of this page).
-2. **Copy the `Example` folder** and give the copy your template's name, like `My-Fade`.
-   The folder name becomes the template's ID, so keep it short and without spaces.
-3. **Edit `template.yml`** in your new folder: set `name`, `description` and `author`,
-   then change the steps.
-4. **Add your fork to Posterama:** **Repositories → Add Repository**, paste your fork's URL
-   (`https://github.com/<you>/posterama-templates`) and sync. Your templates appear in
-   every template picker.
-5. After each change, push to your fork and click **Sync** on the Repositories page.
-
-## Repo layout
+In Posterama, open **Repositories → Add Repository**, paste
 
 ```
-posterama-templates/
-  Example/                    ← one folder per template
-    template.yml              ← required: the steps that draw the poster
-    resources/
-      fonts/                  ← fonts your template uses
-      overlays/               ← PNG overlays, gradients, frames
-      metadata/
-        thumb.png             ← the picture on the template's card
-  template-authoring.md       ← the full reference
+https://github.com/posterama/posterama-templates
 ```
 
-Add as many template folders as you like. Posterama finds every folder that has a
-`template.yml`.
+and sync. Every template below shows up in the template picker, in the editor and when
+you apply a template to a collection or a selection.
 
-## How a template works
+## Templates
 
-Posterama starts from the poster you picked, scaled to **1000 × 1500**, and runs your
-steps on it with ImageMagick, in order. Each step is a list of ImageMagick arguments:
+| | Template | What it does |
+|---|---|---|
+| <img src="Abyss/resources/metadata/thumb.png" width="90"> | **Abyss** | Deep fade to solid black with the logo, a thin rule and the year and genre |
+| <img src="Bottom-logo/resources/metadata/thumb.png" width="90"> | **Bottom-logo** | Black fade from the bottom with the logo placed at the bottom |
+| <img src="Collection/resources/metadata/thumb.png" width="90"> | **Collection** | Collection name in large capitals over a dark fade, with the number of titles |
+| <img src="DarkMatte-Collections-Logo/resources/metadata/thumb.png" width="90"> | **Dark matte collections logo** | DarkMatte look for collections: logo over a dark fade, with the number of titles |
+| <img src="DarkMatte-Collections/resources/metadata/thumb.png" width="90"> | **Dark matte collections** | DarkMatte look for collections: name in large capitals over a dark fade, with the number of titles |
+| <img src="DarkMatte/resources/metadata/thumb.png" width="90"> | **DarkMatte Style** | DarkMatte style with gradient overlay and logo placement |
+| <img src="Duotone/resources/metadata/thumb.png" width="90"> | **Duotone** | Two-colour art tinted by genre, white logo, genre label at the top |
+| <img src="Dynamic-Fade/resources/metadata/thumb.png" width="90"> | **Dynamic Fade** | Filter with dynamic fade based on poster's dominant color |
+| <img src="Float-Clean/resources/metadata/thumb.png" width="90"> | **Float Clean** | Large floating rounded card over a blurred wash of itself, no logo or text |
+| <img src="Float/resources/metadata/thumb.png" width="90"> | **Float** | Poster as a floating rounded card over a blurred wash of itself, logo below |
+| <img src="Greyscale-Text/resources/metadata/thumb.png" width="90"> | **Greyscale-Text** | Black and white filter with faded border and small south-centered signature text |
+| <img src="Greyscale/resources/metadata/thumb.png" width="90"> | **Greyscale** | Black and white filter with faded border and small south-centered signature text |
+| <img src="Marvel/resources/metadata/thumb.png" width="90"> | **Marvel** | Solid black bottom overlay and a White border, logo positioned in the south |
+| <img src="Musikmann-Text/resources/metadata/thumb.png" width="90"> | **Musikmann-Text** | White border with show name at the bottom, no logo |
+| <img src="Nexus/resources/metadata/thumb.png" width="90"> | **Nexus** | Logo in the middle with a blurred background style |
+| <img src="Radiant/resources/metadata/thumb.png" width="90"> | **Radiant** | Thin yellow border with dark radial vignette and small south-centered logo |
+| <img src="Status-Radiant/resources/metadata/thumb.png" width="90"> | **Status-Radiant** | Dynamic status-colored border and badge with radial vignette effect |
+| <img src="Ticket/resources/metadata/thumb.png" width="90"> | **Ticket** | Ticket stub at the bottom with year, runtime or seasons and the TMDB score |
+| <img src="Titan/resources/metadata/thumb.png" width="90"> | **Titan** | Elegant poster with subtle yellow gradient overlay and black ribbon with gold borders containing centered logo at the bottom |
+| <img src="Top-logo/resources/metadata/thumb.png" width="90"> | **Top logo** | Black fade from the top with the logo placed at the top |
+| <img src="Vertex/resources/metadata/thumb.png" width="90"> | **Vertex** | Elegant corner borders with top and bottom gradient overlays, featuring logo placement at the top |
 
-```yaml
-- name: "logo"
-  condition: "hasLogo"          # only when a logo was picked
-  args:
-    - "("
-    - "{{logoPath}}"
-    - "-resize"
-    - "640x240>"                # fit inside 640×240, never enlarge
-    - ")"
-    - "-gravity"
-    - "south"
-    - "-geometry"
-    - "+0+150"                  # 150 px up from the bottom
-    - "-composite"
-```
+Collection templates show the collection's name or logo with the number of titles. A
+collection with no logo of its own borrows one from the film that carries its name.
 
-Anything in `{{ }}` is filled in from TMDB and Plex, for example `{{title}}`, `{{year}}`,
-`{{genre1}}`, `{{voteAverageRounded}}`, `{{certification}}`, `{{seasonNumber}}` or
-`{{collectionMemberCount}}`. Conditions like `isTv`, `isCollection`, `year != null` or
-`genre1 == "Horror"` decide which steps run.
+## Make your own
 
-[`template-authoring.md`](template-authoring.md) lists every variable, condition and
-pattern, with worked examples.
+This repo is a fork of [SuFxGIT/posterama-templates](https://github.com/SuFxGIT/posterama-templates),
+the starter repo. Fork that one to begin with a clean example, or fork this one to start
+from these templates. Each template is a folder with a `template.yml`; the full reference
+is in [`template-authoring.md`](template-authoring.md).
 
-## Tips
-
-- **Try it locally first.** Put a template folder in Posterama's
-  `/config/templates/local/` and it shows up right away, no push or sync needed.
-- **Preview on many posters.** Bright, dark and busy posters all need to work. Select a
-  few in Posterama and use **Apply Template…**: you see a preview of each before anything
-  is saved.
-- **Bundle your fonts** in `resources/fonts/` so the template looks the same on every
-  server. Only include fonts whose license allows it. The Example uses DejaVu Sans, which
-  is free to share (license in `Example/resources/fonts`).
-- **Add a thumbnail** at `resources/metadata/thumb.png` (2:3, like a poster). The easiest
-  way: render a poster with your template in Posterama and use that.
-- **Plan for no logo.** Not every title has one. Draw the title as text when `!hasLogo`,
-  like the Example does.
-
-## Share your templates
-
-Your fork is public, so anyone can add its URL to their Posterama. If you made something
-good, open an issue on [Posterama](https://github.com/SuFxGIT/posterama/issues) with a
-link and a few example posters.
-
-## Examples
-
-[SuFxGIT/poster-templates](https://github.com/SuFxGIT/poster-templates) has 21 finished
-templates (fades, floating cards, duotones, collection posters, rating tickets) to learn from.
+To change a template only for yourself, use **Copy to Local** on Posterama's Templates
+page and edit the copy.
