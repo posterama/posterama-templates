@@ -1,18 +1,19 @@
 # Abyss
 # Like Bottom-logo, but the art sinks into solid black: a deep fade that
 # reaches full black at the bottom edge and rises higher at the corners.
-# The logo sits in the dark with a thin rule and a quiet year / genre line.
+# The logo sits in the dark; seasons and collections get a quiet label under
+# a thin rule.
 # Note: Template ID is determined by the directory name
 
 name: "Abyss"
-description: "Deep fade to solid black with the logo, a thin rule and the year and genre"
-version: "1.1"
+description: "Deep fade to solid black with the logo low in the dark"
+version: "1.2"
 author: "SuFx"
 
 variables:
   metaLine:
     type: expr
-    value: "isSeason ? (seasonName|default('')|upper) : isCollection ? (collectionMemberCount > 0 ? 'COLLECTION  ·  ' + collectionMemberCount + ' TITLES' : 'COLLECTION') : year != null ? (genre1 != null ? year + '   ·   ' + genre1|upper : year + '') : (genre1|default('')|upper)"
+    value: "isSeason ? (seasonName|default('')|upper) : isCollection ? 'COLLECTION' : ''"
 
   titleSize:
     type: expr

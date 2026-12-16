@@ -1,12 +1,13 @@
 # Duotone
 # Recolours the art in two inks picked by the first genre (horror in blood
 # red, sci-fi in electric cyan, comedy in sunshine yellow…), then sets the
-# logo in white over a fade of the dark ink, with the genre at the top.
+# logo in white over a fade of the dark ink. Seasons and collections get a
+# small label at the top.
 # Note: Template ID is determined by the directory name
 
 name: "Duotone"
-description: "Two-colour art tinted by genre, white logo, genre label at the top"
-version: "1.1"
+description: "Two-colour art tinted by genre, with a white logo"
+version: "1.2"
 author: "SuFx"
 
 variables:
@@ -68,7 +69,7 @@ variables:
 
   genreLabel:
     type: expr
-    value: "isSeason ? (seasonName|default('')|upper) : isCollection ? 'COLLECTION' : (genre1|default('')|upper)"
+    value: "isSeason ? (seasonName|default('')|upper) : isCollection ? 'COLLECTION' : ''"
 
   titleSize:
     type: expr

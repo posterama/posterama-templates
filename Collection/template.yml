@@ -1,12 +1,12 @@
 # Collection poster
 # Darkens the lower part of the art and sets the collection name in large
-# capitals, with a thin rule and a "COLLECTION · N TITLES" label under it.
+# capitals, with a thin rule and a "COLLECTION" label under it.
 # A logo, when one is picked, replaces the name.
 # Note: Template ID is determined by the directory name
 
 name: "Collection"
-description: "Collection name in large capitals over a dark fade, with the number of titles"
-version: "1.2"
+description: "Collection name in large capitals over a dark fade, with a COLLECTION label"
+version: "1.3"
 author: "SuFx"
 
 variables:
@@ -14,9 +14,6 @@ variables:
     type: expr
     value: "title == null ? 100 : title.length <= 8 ? 130 : title.length <= 14 ? 108 : title.length <= 22 ? 90 : 76"
 
-  countLabel:
-    type: expr
-    value: "collectionMemberCount > 0 ? 'COLLECTION  ·  ' + collectionMemberCount + (collectionMemberCount == 1 ? ' TITLE' : ' TITLES') : 'COLLECTION'"
 
 steps:
   - name: "darken-bottom"
@@ -107,7 +104,7 @@ steps:
       - "34"
       - "-kerning"
       - "9"
-      - "label:{{countLabel}}"
+      - "label:COLLECTION"
       - ")"
       - "-gravity"
       - "south"

@@ -1,12 +1,13 @@
 <h1 align="center">Posterama default templates</h1>
 
 <p align="center">
-  The 18 ready-made poster templates for <a href="https://github.com/SuFxGIT/posterama">Posterama</a>:
-  fades, floating cards, duotones, tickets and collection posters.
+  The 16 ready-made poster templates for <a href="https://github.com/SuFxGIT/posterama">Posterama</a>:
+  fades, floating cards, duotones and collection posters. Design only: no years, ratings or
+  title counts printed on the art.
 </p>
 
 <p align="center">
-  <img src="docs/templates-gallery.jpg" alt="All 18 templates" width="900">
+  <img src="docs/templates-gallery.jpg" alt="All 16 templates" width="900">
 </p>
 
 ## Use them
@@ -24,10 +25,10 @@ you apply a template to a collection or a selection.
 
 | | Template | What it does |
 |---|---|---|
-| <img src="Abyss/resources/metadata/thumb.png" width="90"> | **Abyss** | Deep fade to solid black with the logo, a thin rule and the year and genre |
+| <img src="Abyss/resources/metadata/thumb.png" width="90"> | **Abyss** | Deep fade to solid black with the logo low in the dark |
 | <img src="Bottom-logo/resources/metadata/thumb.png" width="90"> | **Bottom Logo** | Black fade from the bottom with the logo at the bottom |
-| <img src="Collection/resources/metadata/thumb.png" width="90"> | **Collection** | Collection name in large capitals over a dark fade, with the number of titles |
-| <img src="Duotone/resources/metadata/thumb.png" width="90"> | **Duotone** | Two-colour art tinted by genre, white logo, genre label at the top |
+| <img src="Collection/resources/metadata/thumb.png" width="90"> | **Collection** | Collection name in large capitals over a dark fade, with a COLLECTION label |
+| <img src="Duotone/resources/metadata/thumb.png" width="90"> | **Duotone** | Two-colour art tinted by genre, with a white logo |
 | <img src="Dynamic-Fade/resources/metadata/thumb.png" width="90"> | **Dynamic Fade** | Fade in the poster's own dominant colour, with the logo at the bottom |
 | <img src="Float/resources/metadata/thumb.png" width="90"> | **Float** | Poster as a floating rounded card over a blurred wash of itself, logo below |
 | <img src="Float-Clean/resources/metadata/thumb.png" width="90"> | **Float Clean** | Large floating rounded card over a blurred wash of itself, no logo or text |
@@ -37,8 +38,6 @@ you apply a template to a collection or a selection.
 | <img src="Musikmann-Text/resources/metadata/thumb.png" width="90"> | **Musikmann Text** | White border with the title at the bottom and an optional logo in the middle |
 | <img src="Nexus/resources/metadata/thumb.png" width="90"> | **Nexus** | Blurred, darkened art with the logo in the middle |
 | <img src="Radiant/resources/metadata/thumb.png" width="90"> | **Radiant** | Thin yellow border, a dark radial vignette and a small logo at the bottom |
-| <img src="Status-Radiant/resources/metadata/thumb.png" width="90"> | **Status Radiant** | Border and badge coloured by the show's status, with a radial vignette |
-| <img src="Ticket/resources/metadata/thumb.png" width="90"> | **Ticket** | Ticket stub at the bottom with year, runtime or seasons and the TMDB score |
 | <img src="Titan/resources/metadata/thumb.png" width="90"> | **Titan** | Soft gold gradient and a black ribbon with gold edges holding the logo |
 | <img src="Top-logo/resources/metadata/thumb.png" width="90"> | **Top Logo** | Black fade from the top with the logo at the top |
 | <img src="Vertex/resources/metadata/thumb.png" width="90"> | **Vertex** | Corner borders, top and bottom gradients, and the logo at the top |
