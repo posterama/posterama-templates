@@ -46,4 +46,4 @@ steps:
       - "south"
       - "-annotate"
       - "+0+100"
-      - "{{seasonName}}"
+      - "{{seasonLabel}}"

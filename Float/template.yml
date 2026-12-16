@@ -15,7 +15,7 @@ variables:
 
   subLine:
     type: expr
-    value: "isSeason ? (seasonName|default('')|upper) : isCollection ? 'COLLECTION' : ''"
+    value: "isSeason ? (seasonLabel|upper) : isCollection ? 'COLLECTION' : ''"
 
 steps:
   - name: "float-card"
