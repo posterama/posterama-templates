@@ -1,13 +1,13 @@
 <h1 align="center">Posterama default templates</h1>
 
 <p align="center">
-  The 16 ready-made poster templates for <a href="https://github.com/SuFxGIT/posterama">Posterama</a>:
+  The 15 ready-made poster templates for <a href="https://github.com/SuFxGIT/posterama">Posterama</a>:
   fades, floating cards, duotones and collection posters. Design only: no years, ratings or
   title counts printed on the art.
 </p>
 
 <p align="center">
-  <img src="docs/templates-gallery.jpg" alt="All 16 templates" width="900">
+  <img src="docs/templates-gallery.jpg" alt="All 15 templates" width="900">
 </p>
 
 ## Use them
@@ -35,7 +35,6 @@ you apply a template to a collection or a selection.
 | <img src="Greyscale/resources/metadata/thumb.png" width="90"> | **Greyscale** | Black and white with a dark fade and the logo at the bottom |
 | <img src="Greyscale-Text/resources/metadata/thumb.png" width="90"> | **Greyscale Text** | Black and white with a faded border and the title in capitals at the bottom |
 | <img src="Marvel/resources/metadata/thumb.png" width="90"> | **Marvel** | White border and a solid black band at the bottom holding the logo |
-| <img src="Musikmann-Text/resources/metadata/thumb.png" width="90"> | **Musikmann Text** | White border with the title at the bottom and an optional logo in the middle |
 | <img src="Nexus/resources/metadata/thumb.png" width="90"> | **Nexus** | Blurred, darkened art with the logo in the middle |
 | <img src="Radiant/resources/metadata/thumb.png" width="90"> | **Radiant** | Thin yellow border, a dark radial vignette and a small logo at the bottom |
 | <img src="Titan/resources/metadata/thumb.png" width="90"> | **Titan** | Soft gold gradient and a black ribbon with gold edges holding the logo |
@@ -43,9 +42,10 @@ you apply a template to a collection or a selection.
 | <img src="Vertex/resources/metadata/thumb.png" width="90"> | **Vertex** | Corner borders, top and bottom gradients, and the logo at the top |
 
 The Collection template shows the collection's name or logo with the number of titles. A
-collection with no logo of its own borrows one from the film that carries its name. For
-more collection styles, see [DarkMatte Variations](https://github.com/SuFxGIT/darkmatte-variations)
-in Posterama's Community tab.
+collection with no logo of its own borrows one from the film that carries its name. More packs, such as
+[DarkMatte Variations](https://github.com/SuFxGIT/darkmatte-variations) and
+[Musikmann Variations](https://github.com/SuFxGIT/musikmann-variations), are in Posterama's
+Community tab.
 
 ## Make your own
 
