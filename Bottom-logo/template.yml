@@ -1,38 +1,40 @@
 # Bottom Logo
-# Black fade rising from the bottom edge, logo at the bottom with a soft
-# shadow so it reads on any art
+# Musikmann's fade (solid black bottom, clear-to-black above it), logo at the
+# bottom with a soft shadow so it reads on any art
 # Note: Template ID is determined by the directory name
 
 name: "Bottom Logo"
 description: "Black fade from the bottom with the logo at the bottom"
-version: "1.3"
+version: "1.4"
 author: "PosterApp"
 
 steps:
-  - name: "add-bottom-fade"
+  - name: "add-solid-black-bottom"
     condition: "hasLogo"
     args:
-      # Two stacked gradients: a long gentle one and a short deep one,
-      # so the fade has no visible edge
+      # Musikmann's fade: solid black across the bottom 200px...
       - "("
       - "-size"
-      - "1000x750"
-      - "gradient:none-rgba(0,0,0,0.5)"
+      - "1000x200"
+      - "xc:black"
       - ")"
       - "-gravity"
       - "south"
-      - "-compose"
-      - "over"
       - "-composite"
+
+  - name: "add-bottom-gradient"
+    condition: "hasLogo"
+    args:
+      # ...and a 300px fade from clear to black just above it
       - "("
       - "-size"
-      - "1000x420"
-      - "gradient:none-rgba(0,0,0,0.75)"
+      - "1000x300"
+      - "gradient:transparent-black"
       - ")"
       - "-gravity"
       - "south"
-      - "-compose"
-      - "over"
+      - "-geometry"
+      - "+0+200"
       - "-composite"
 
   - name: "add-logo"
