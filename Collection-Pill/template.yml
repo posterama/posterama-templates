@@ -1,0 +1,24 @@
+# Collection Pill
+# Only a white COLLECTION pill at the top centre (resources/pill.png, 600x104, fully
+# rounded, 34 px from the top: the exact size and place of the IMDb/Letterboxd ratings bar
+# on movie posters). The poster itself is left as it is, so pick a textless one.
+# Note: Template ID is determined by the directory name
+
+name: "Collection Pill"
+description: "Only a white COLLECTION pill at the top, for textless collection posters"
+version: "1.0"
+author: "SuFx"
+
+steps:
+  - name: "pill"
+    args:
+      - "("
+      - "{{templateResources}}/pill.png"
+      - ")"
+      - "-gravity"
+      - "north"
+      - "-geometry"
+      - "+0+34"
+      - "-compose"
+      - "over"
+      - "-composite"
