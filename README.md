@@ -1,13 +1,13 @@
 <h1 align="center">Posterama default templates</h1>
 
 <p align="center">
-  The 15 ready-made poster templates for <a href="https://github.com/SuFxGIT/posterama">Posterama</a>:
+  The 16 ready-made poster templates for <a href="https://github.com/SuFxGIT/posterama">Posterama</a>:
   fades, floating cards, duotones and collection posters. Design only: no years, ratings or
   title counts printed on the art.
 </p>
 
 <p align="center">
-  <img src="docs/templates-gallery.jpg" alt="All 15 templates" width="900">
+  <img src="docs/templates-gallery.jpg" alt="All 16 templates" width="900">
 </p>
 
 ## Use them
@@ -27,6 +27,7 @@ you apply a template to a collection or a selection.
 |---|---|---|
 | <img src="Abyss/resources/metadata/thumb.png" width="90"> | **Abyss** | Deep fade to solid black with the logo low in the dark |
 | <img src="Bottom-logo/resources/metadata/thumb.png" width="90"> | **Bottom Logo** | Black fade from the bottom with the logo at the bottom |
+| <img src="Bottom-Logo-Pill-Collections/resources/metadata/thumb.png" width="90"> | **Bottom Logo Pill Collections** | Bottom Logo with a white COLLECTION pill at the top, for collections |
 | <img src="Collection/resources/metadata/thumb.png" width="90"> | **Collection** | Collection name in large capitals over a dark fade, with a COLLECTION label |
 | <img src="Duotone/resources/metadata/thumb.png" width="90"> | **Duotone** | Two-colour art tinted by genre, with a white logo |
 | <img src="Dynamic-Fade/resources/metadata/thumb.png" width="90"> | **Dynamic Fade** | Fade in the poster's own dominant colour, with the logo at the bottom |
