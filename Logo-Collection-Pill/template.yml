@@ -1,0 +1,119 @@
+# Logo Collection Pill
+# Collection Pill with the logo at the bottom, as in Bottom Logo: Musikmann's fade
+# (solid black bottom 200px, clear-to-black above it) with the logo at the bottom,
+# plus a white COLLECTION pill at the top centre
+# (resources/pill.png, 600x104, fully rounded, 34 px from the top: the exact size and
+# place of the IMDb/Letterboxd ratings bar on movie posters). With no logo, the
+# collection name is set in white capitals where the logo would sit.
+# Note: Template ID is determined by the directory name
+
+name: "Logo Collection Pill"
+description: "The logo at the bottom over a black fade and a white COLLECTION pill at the top, for collections"
+version: "3.0"
+author: "SuFx"
+
+variables:
+  nameSize:
+    type: expr
+    value: "title == null ? 96 : title.length <= 12 ? 96 : title.length <= 18 ? 80 : title.length <= 26 ? 64 : 52"
+
+steps:
+  - name: "add-solid-black-bottom"
+    args:
+      - "("
+      - "-size"
+      - "1000x200"
+      - "xc:black"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-composite"
+
+  - name: "add-bottom-gradient"
+    args:
+      - "("
+      - "-size"
+      - "1000x300"
+      - "gradient:transparent-black"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-geometry"
+      - "+0+200"
+      - "-composite"
+
+  - name: "add-logo"
+    condition: "hasLogo"
+    args:
+      # Logo with a soft black glow cut from its own shape, as in Bottom Logo
+      - "("
+      - "{{logoPath}}"
+      - "-resize"
+      - "600x200>"
+      - "-background"
+      - "none"
+      - "("
+      - "+clone"
+      - "-background"
+      - "black"
+      - "-shadow"
+      - "70x14+0+0"
+      - ")"
+      - "+swap"
+      - "-background"
+      - "none"
+      - "-layers"
+      - "merge"
+      - "+repage"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-geometry"
+      - "+0+72"
+      - "-compose"
+      - "over"
+      - "-composite"
+
+  - name: "collection-name"
+    condition: "!hasLogo && title != null"
+    args:
+      # No logo: the collection name in capitals, fitted to 880 px wide
+      - "("
+      - "+size"
+      - "-stroke"
+      - "none"
+      - "-strokewidth"
+      - "0"
+      - "-background"
+      - "none"
+      - "-font"
+      - "{{templateResources}}/fonts/NunitoSans-Bold.ttf"
+      - "-pointsize"
+      - "{{nameSize}}"
+      - "-fill"
+      - "white"
+      - "label:{{title|upper}}"
+      - "-resize"
+      - "880x>"
+      - ")"
+      - "-gravity"
+      - "south"
+      - "-geometry"
+      - "+0+100"
+      - "-compose"
+      - "over"
+      - "-composite"
+
+  - name: "pill"
+    args:
+      # White COLLECTION pill, the size and place of the ratings bar
+      - "("
+      - "{{templateResources}}/pill.png"
+      - ")"
+      - "-gravity"
+      - "north"
+      - "-geometry"
+      - "+0+34"
+      - "-compose"
+      - "over"
+      - "-composite"

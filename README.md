@@ -28,7 +28,6 @@ you apply a template to a collection or a selection.
 |---|---|---|
 | <img src="Abyss/resources/metadata/thumb.png" width="90"> | **Abyss** | Deep fade to solid black with the logo low in the dark |
 | <img src="Bottom-logo/resources/metadata/thumb.png" width="90"> | **Bottom Logo** | Black fade from the bottom with the logo at the bottom |
-| <img src="Bottom-Logo-Pill-Collections/resources/metadata/thumb.png" width="90"> | **Bottom Logo Pill Collections** | Glow in the art's own colour, the logo in the middle and a white COLLECTION pill at the top, for collections |
 | <img src="Collection/resources/metadata/thumb.png" width="90"> | **Collection** | Collection name in large capitals over a dark fade, with a COLLECTION label |
 | <img src="Duotone/resources/metadata/thumb.png" width="90"> | **Duotone** | Two-colour art tinted by genre, with a white logo |
 | <img src="Dynamic-Fade/resources/metadata/thumb.png" width="90"> | **Dynamic Fade** | Fade in the poster's own dominant colour, with the logo at the bottom |
@@ -36,11 +35,12 @@ you apply a template to a collection or a selection.
 | <img src="Float-Clean/resources/metadata/thumb.png" width="90"> | **Float Clean** | Large floating rounded card over a blurred wash of itself, no logo or text |
 | <img src="Greyscale/resources/metadata/thumb.png" width="90"> | **Greyscale** | Black and white with a dark fade and the logo at the bottom |
 | <img src="Greyscale-Text/resources/metadata/thumb.png" width="90"> | **Greyscale Text** | Black and white with a faded border and the title in capitals at the bottom; long titles split onto a smaller second line |
+| <img src="Logo-Collection-Pill/resources/metadata/thumb.png" width="90"> | **Logo Collection Pill** | The logo at the bottom over a black fade and a white COLLECTION pill at the top, for collections |
 | <img src="Marvel/resources/metadata/thumb.png" width="90"> | **Marvel** | White border and a solid black band at the bottom holding the logo |
 | <img src="Nexus/resources/metadata/thumb.png" width="90"> | **Nexus** | Blurred, darkened art with the logo in the middle |
 | <img src="Radiant/resources/metadata/thumb.png" width="90"> | **Radiant** | Thin yellow border, a dark radial vignette and a small logo at the bottom |
 | <img src="Titan/resources/metadata/thumb.png" width="90"> | **Titan** | Soft gold gradient and a black ribbon with gold edges holding the logo |
-| <img src="Top-logo/resources/metadata/thumb.png" width="90"> | **Top Logo** | Black fade from the top with the logo at the top |
+| <img src="Top-logo/resources/metadata/thumb.png" width="90"> | **Top Logo** | Bottom Logo's black fade turned upside down, with the logo at the top |
 | <img src="Vertex/resources/metadata/thumb.png" width="90"> | **Vertex** | Corner borders, top and bottom gradients, and the logo at the top |
 
 The Collection template shows the collection's name or logo with the number of titles. A

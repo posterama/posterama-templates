@@ -1,38 +1,41 @@
 # Top Logo
-# Black fade falling from the top edge, logo at the top with a soft
-# shadow so it reads on any art
+# Bottom Logo turned upside down: Musikmann's fade (solid black top 200px,
+# black-to-clear below it) with the logo at the top and a soft shadow so it
+# reads on any art
 # Note: Template ID is determined by the directory name
 
 name: "Top Logo"
 description: "Black fade from the top with the logo at the top"
-version: "1.2"
+version: "2.0"
 author: "PosterApp"
 
 steps:
-  - name: "add-top-fade"
+  - name: "add-solid-black-top"
     condition: "hasLogo"
     args:
-      # Two stacked gradients: a long gentle one and a short deep one,
-      # so the fade has no visible edge
+      # Bottom Logo's fade turned upside down: solid black across the top 200px...
       - "("
       - "-size"
-      - "1000x700"
-      - "gradient:rgba(0,0,0,0.5)-none"
+      - "1000x200"
+      - "xc:black"
       - ")"
       - "-gravity"
       - "north"
-      - "-compose"
-      - "over"
       - "-composite"
+
+  - name: "add-top-gradient"
+    condition: "hasLogo"
+    args:
+      # ...and a 300px fade from black to clear just below it
       - "("
       - "-size"
-      - "1000x400"
-      - "gradient:rgba(0,0,0,0.75)-none"
+      - "1000x300"
+      - "gradient:black-transparent"
       - ")"
       - "-gravity"
       - "north"
-      - "-compose"
-      - "over"
+      - "-geometry"
+      - "+0+200"
       - "-composite"
 
   - name: "add-logo"
